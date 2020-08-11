@@ -1,4 +1,4 @@
-{
+`{
   entities: {
     users: {
       1: {
@@ -32,4 +32,4 @@
     assetSearch: ["No results"]
   },
   session: { currentUserId: 1 }
-}
+}`
