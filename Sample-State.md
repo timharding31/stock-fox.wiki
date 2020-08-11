@@ -25,7 +25,8 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    displayMode: light/dark
   },
   errors: {
     login: ["Incorrect username and/or password"],
