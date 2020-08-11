@@ -1,4 +1,4 @@
-`{
+```{
   entities: {
     users: {
       1: {
@@ -6,14 +6,14 @@
         username: "timharding_"
       }
     },
-    watch_lists: {
+    watchLists: {
       11: {
         id: 11,
         user_id: 1,
         asset_id: 21
       }
     },
-    watched_assets: {
+    watchedAssets: {
       21: {
         id: 21,
         ticker: "GOOG"
@@ -32,4 +32,4 @@
     assetSearch: ["No results"]
   },
   session: { currentUserId: 1 }
-}`
+}```
