@@ -28,7 +28,7 @@
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
 
-### `portfolios`
+### `portfolios` (Bonus?)
 |col_name|data_type|details|
 |--------|---------|-------|
 |`id`|integer|not null, primary key|
@@ -42,6 +42,7 @@
 |`list_type`|string|not null, indexed|
 |`asset_id`|integer|not null, indexed, foreign key|
 |`asset_type`|string|not null, indexed|
+|`amt`|integer|(only if implementing portfolios)|
 
 ### `tags`
 |col_name|data_type|details|
