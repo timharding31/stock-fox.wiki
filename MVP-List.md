@@ -11,9 +11,9 @@ MenInTights, a Robinhood clone, is an application where users can sign-in and le
 * Current & historical price information (stock api/crypto api)
 * Asset-specific news feed
 * Tagging (users' watchlist, tags like 'Top 100', etc.)
-### 4. Watchlist & Mock Transactions (8/24/20, 2 days)
-* Users can add stocks to their portfolio or watchlist
-* Calculate real-time & historical value of portfolio
+### 4. Watchlist (CRUD) (8/24/20, 2 days)
+* Users can add stocks to their watchlist
+* Calculate real-time & historical value of watchlist
 ### 5. User Dashboard & Portfolio (8/26/20, 2 days)
 * Display historical changes to portfolio & watchlist value
 * Show other assets in sidebar
