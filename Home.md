@@ -1,1 +1,1 @@
-Welcome to the men-in-tights wiki!
+Welcome to the StockFox wiki!
