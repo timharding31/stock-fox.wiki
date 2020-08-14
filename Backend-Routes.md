@@ -6,7 +6,6 @@ GET / StaticPagesController#root
 ## API Endpoints
 
 ### users
-* `GET /api/users/:id` - returns the user information of displayed chirps and for the User Search feature
 * `POST /api/users` - sign up
 
 ### session
@@ -14,15 +13,23 @@ GET / StaticPagesController#root
 * `DELETE /api/session` - log out
 
 ### stocks
-* `GET /api/stocks/:id` - returns stock information
+* `GET /api/stocks` - returns all stocks' information
+* `GET /api/stocks/:id` - returns single stock's information
+* `POST /api/stocks/:stock_id/watches` - adds stock to current user's watchlist
+* `DELETE /api/stocks/:stock_id/watches` - removes stock from current user's watchlist
+* `POST /api/stocks/:stock_id/collections/:collection_id` - adds stock to single collection
+* `DELETE /api/stocks/:stock_id/collections/:collection_id` - removes stock from single collection
+* `PATCH /api/stocks/:id` - updates a stock's price in DB (once per day)
 
 ### cryptos
-* `GET /api/cryptos/:id` - return crypto information
+* `GET /api/cryptos` - returns all cryptos' information
+* `GET /api/cryptos/:id` - returns single crypto asset's information
+* `POST /api/cryptos/:crypto_id/watches` - adds crypto to current user's watchlist
+* `DELETE /api/cryptos/:crypto_id/watches` - removes crypto from current user's watchlist
+* `PATCH /api/cryptos/:id` - updates a crypto asset's price in DB (once per day)
 
 ### watches
-* `GET /api/users/:user_id/watches` - returns user's watched assets
-* `POST /api/users/:user_id/watches` - adds asset to watchlist
-* `DELETE /api/users/:user_id/watches/:asset_type/:asset_id` - removes asset from watchlist (not sure if this is RESTful)
+* `GET /api/watches` - returns user's watched assets
 
 ### collections
 * `GET /api/collection` - returns all collection names
