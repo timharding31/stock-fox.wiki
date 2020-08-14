@@ -15,7 +15,10 @@ The following routes, defined in App, will render components between NavBar and 
 
 * `/` (logged in)
   * `User Dashboard`
-    * `WatchlistIndex`
+    * `WatchlistShow`
+      * `StockPriceSummary`
+      * `CryptoPriceSummary`
+    * `CollectionIndex`
     * `NewsFeedComponent`
 
 * `/login`
@@ -25,21 +28,22 @@ The following routes, defined in App, will render components between NavBar and 
   * `SessionForm`
 
 * `/stocks/:stockSymbol`
-  * `CollectionsComponent`
-  * `StockPriceComponent`
+  * `StockCollectionsComponent`
+  * `StockPriceDetail`
   * `StockInformationComponent`
   * `StockChartComponent`
   * `StockNewsComponent`
   * `AddToWatchlist`
 
 * `/crypto/:cryptoSymbol`
-  * `CryptoPriceComponent`
+  * `CryptoPriceDetail`
   * `CryptoChartComponent`
   * `CryptoNewsComponent`
   * `AddToWatchlist`
 
 * `/collections/:collectionId`
-  * `CollectionComponent`
+  * `CollectionShow`
+  * `NewsFeedComponent`
 
-* `/users/:userId/watchlist`
-  * `CollectionComponent` (Watchlist is a Collection)
+* `/watchlist`
+  * `CollectionComponent` (Watchlist is a special type of Collection)
