@@ -28,9 +28,9 @@ GET / StaticPagesController#root
 * `DELETE /api/cryptos/:crypto_id/watchlist` - removes crypto from current user's watchlist
 * `PATCH /api/cryptos/:id` - updates a crypto asset's price in DB (once per day)
 
-### watches
+### watchlist
 * `GET /api/watchlist` - returns current user's watched assets
 
 ### collections
-* `GET /api/collection` - returns all collection names
+* `GET /api/collections` - returns all collection names
 * `GET /api/collections/:collection_id` - returns collection information
