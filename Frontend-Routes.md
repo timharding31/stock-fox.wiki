@@ -27,6 +27,9 @@ The following routes, defined in App, will render components between NavBar and 
 * `/signup`
   * `SessionForm`
 
+* `/stocks/`
+  * `StockIndex`
+
 * `/stocks/:stockSymbol`
   * `StockCollectionsComponent`
   * `StockPriceDetail`
@@ -35,11 +38,17 @@ The following routes, defined in App, will render components between NavBar and 
   * `StockNewsComponent`
   * `AddToWatchlist`
 
+* `/crypto/`
+  * `CryptoIndex`
+
 * `/crypto/:cryptoSymbol`
   * `CryptoPriceDetail`
   * `CryptoChartComponent`
   * `CryptoNewsComponent`
   * `AddToWatchlist`
+
+* `/collections/`
+  * `CollectionIndex`
 
 * `/collections/:collectionId`
   * `CollectionShow`
