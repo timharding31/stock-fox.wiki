@@ -1,3 +1,5 @@
+# store prices as integers (# of cents)
+
 # Postgres Database Schema
 
 ### `users`
