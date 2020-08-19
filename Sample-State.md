@@ -7,7 +7,7 @@
         username: "timharding_"
       }
     },
-    watchList: {
+    watchlist: {
       stocks: ['AAPL', 'GOOG'],
       crypto: ['BTC'],
     },
