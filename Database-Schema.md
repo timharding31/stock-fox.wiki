@@ -1,5 +1,3 @@
-# store prices as integers (# of cents)
-
 # Postgres Database Schema
 
 ### `users`
@@ -32,6 +30,7 @@
 
 * index on `symbol, unique: true`
   * (`price` & `marketcap` are saved to DB once/day. Real-time price default in application is handled via API call)
+* `price` is stored as integer (price in _cents_)
 
 ### `cryptos`
 |col_name|data_type|details|
@@ -43,6 +42,7 @@
 
 * index on `symbol, unique: true`
   * (`price` is saved to DB once/day. Real-time price information in application is handled via API call)
+* `price` is stored as integer (price in _cents_)
 
 ### `watches`
 |col_name|data_type|details|
