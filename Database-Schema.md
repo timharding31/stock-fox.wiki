@@ -23,11 +23,15 @@
 |`id`|integer|not null, primary key|
 |`name`|string|not null|
 |`symbol`|string|not null, indexed, unique|
-|`price`|float|not null|
+|`price`|integer|not null|
+|`exchange`|string||
+|`marketcap`|string||
+|`ipoyear`|integer||
+|`sector`|string|
+|`industry`|string||
 
 * index on `symbol, unique: true`
-  * (`price` is saved to DB once/day. Real-time price information in application is handled via API call)
-  * (other company information will be handled via API call, not stored in DB)
+  * (`price` & `marketcap` are saved to DB once/day. Real-time price default in application is handled via API call)
 
 ### `cryptos`
 |col_name|data_type|details|
@@ -45,14 +49,13 @@
 |--------|---------|-------|
 |`id`|integer|not null, primary key|
 |`user_id`|integer|not null, indexed, foreign key|
-|`asset_id`|integer|not null, indexed, foreign key|
-|`asset_type`|string|not null, indexed|
+|`watchable_id`|integer|not null, indexed, foreign key|
+|`watchable_type`|string|not null, indexed|
 
 * `user_id` references `users` table
 * index on `user_id`
-* `asset_id` references `stocks` or `cryptos` table (determined by polymorphic asset_type)
-* index on `asset_id`
-* index on `[asset_type, asset_id]`
+* `watchable_id` references `stocks` or `cryptos` table (determined by polymorphic `watchable_type`)
+* index on `[watchable_type, watchable_id]`
 * `validates asset_id, uniqueness: { scope: [:asset_type, :user_id] }`
 
 ### `portfolios` (bonus functionality)
